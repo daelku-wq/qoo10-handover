@@ -384,7 +384,7 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <tr><td>판매가</td><td>상품의 기본 가격. 정산 화면에선 「체결가격」이라고 나와요 <span class="tag qsm">QSM 도움말 962</span></td></tr>
 <tr><td>참고가 (参考価格)</td><td>할인 전 가격처럼 보여 주는 값. 앱에선 참고가 대비 할인율로 표시돼요 <a class="src" href="https://article-university.qoo10.jp/entry/69" target="_blank" rel="noopener">근거</a>. <a href="#price">설정 규칙</a></td></tr>
 <tr><td>타임세일 / 데일리딜</td><td>판매가에서 바로 깎아 주는 할인(일본어 タイムセール / 今日の特価=오늘의 특가). 판매가의 1% 이상이어야 등록돼요 <a class="src" href="https://article-university.qoo10.jp/entry/98" target="_blank" rel="noopener">근거</a></td></tr>
-<tr><td>히가와리 (日替わり)</td><td>행사 중 하루씩 돌아가며 한 라인만 추가 할인하는 것. 우리는 타임세일 −100엔, 1인 1개로 걸어요 <span class="tag team">팀 경험</span></td></tr>
+<tr><td>히가와리 (日替わり)</td><td>행사 중 하루씩 돌아가며 한 라인만 추가 할인하는 것. 대상·금액은 스킴마다 달라요. 타임세일로 걸고 1인 1개로 제한해요 <span class="tag team">팀 경험</span></td></tr>
 <tr><td>샵쿠폰 / 단골고객 쿠폰</td><td>판매자가 부담하는 쿠폰. 행사용 샵쿠폰(조건·할인율은 행사 스킴마다 달라요)은 혜택관리 → 「단골고객 쿠폰」으로 만들어요 <span class="tag team">팀 경험</span></td></tr>
 <tr><td>메가와리 (メガ割)</td><td>연 4회 큰 세일. 20% 쿠폰을 큐텐과 판매자가 같이 부담, 사전 신청 필요 <a class="src" href="https://university.qoo10.jp/faq/" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td>메가포 (メガポ)</td><td>매월 열리는 포인트 환원 세일 <a class="src" href="https://university.qoo10.jp/entry-guide/" target="_blank" rel="noopener">근거</a></td></tr>
@@ -435,16 +435,16 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <div class="calc-out" id="calcOut"></div>
 <small>순서: 판매가 → 타임세일 → 행사 쿠폰(타임세일 적용가 기준, 반올림) → 샵쿠폰(행사 쿠폰 적용 후 금액으로 문턱 판단). 샵쿠폰 할인액 반올림은 추정이에요. 참고가 ×1.3은 팀 경험, 나머지는 큐텐 규칙이에요. 실제 등록 전에는 고객사가 확인한 가격표와 꼭 대조하세요.</small>
 </div>
-<h2 id="price-s1">규칙 1. 참고가 = 판매가 × 1.3</h2>
+<h2 id="price-s1">규칙 1. 참고가는 스킴대로, 없으면 지난 행사와 같게</h2>
 <ul><li>앱에선 참고가 대비 할인율이, PC에선 판매가 대비 할인액이 보여요 <a class="src" href="https://article-university.qoo10.jp/entry/69" target="_blank" rel="noopener">근거</a>. 큐텐대학에 참고가 세부 규칙 글은 없어요.</li>
-<li>우리 팀은 행사 참고가를 지난 메가와리 참고가와 같게 고정하고, <b>참고가가 없거나 판매가보다 낮으면 판매가 × 1.3</b>으로 넣어요 <span class="tag team">팀 경험</span></li></ul>
+<li>참고가는 행사 스킴에 정해진 대로 넣어요. 스킴에 따로 없으면 지난 메가와리 참고가와 같게 두고, <b>그것도 없거나 판매가보다 낮으면 판매가 × 1.3</b>으로 넣어요 <span class="tag team">팀 경험</span></li></ul>
 <h2 id="price-s2">규칙 2. 가격 인상은 모니터링 기간 전에 한 번에</h2>
 <ul><li>보통 행사 시작 1~2주 전의 7일간 가격이 기준이에요. 행사 때 이보다 비싸면 그 상품은 즉시 빠지고 다시 못 들어가요 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a></li>
 <li>걸어 두었던 타임세일을 지워서 최종가가 오르는 것도 인상이에요 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a>. 옵션가를 올리는 것도 인상이에요 <span class="tag team">팀 경험</span></li>
 <li>내리는 건 괜찮아요. 샵쿠폰 금액 조정도 괜찮아요. 단, 판매가 자체를 올리고 쿠폰으로 메우면 위반이에요 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a> <a class="src" href="https://article-university.qoo10.jp/entry/01" target="_blank" rel="noopener">근거</a></li>
 <li>꼭 올려야 하면 큐텐 MD에게 <b>어뷰즈 사전예외 신청</b>을 하고, 승인 전엔 QSM 가격을 바꾸지 않아요. 대상 상품은 한 번에 모아서 보내요 <span class="tag team">팀 경험</span></li></ul>
 <h2 id="price-s3">규칙 3. 타임세일 할인은 판매가의 1% 이상</h2>
-<ul><li>판매가보다 1% 이상 깎아야 등록돼요 <a class="src" href="https://article-university.qoo10.jp/entry/98" target="_blank" rel="noopener">근거</a>. 그래서 판매가 1만 엔이 넘는 상품은 히가와리 −100엔을 못 걸어요 <span class="tag team">팀 경험</span></li>
+<ul><li>판매가보다 1% 이상 깎아야 등록돼요 <a class="src" href="https://article-university.qoo10.jp/entry/98" target="_blank" rel="noopener">근거</a>. 그래서 판매가가 높을수록 최소 할인액도 커져요(판매가 1만 엔이면 100엔 이상). 히가와리 금액을 정할 때 먼저 확인하세요 <span class="tag team">팀 경험</span></li>
 <li>등록 위치: 프로모션 → 「타임세일 & 데일리딜 할인 설정」. 상품 단위라 그 상품의 모든 옵션에 같이 걸려요. 1인당 1개로 제한해서 걸어요 <span class="tag team">팀 경험</span></li></ul>
 <h2 id="price-s4">규칙 4. 옵션가는 판매가의 −50% ~ +50%</h2>
 <ul><li>옵션 추가금은 판매가의 ±50% 안이어야 해요 <span class="tag qsm">QSM 도움말 55·38</span></li>
@@ -467,7 +467,7 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <tr><td><b>D-90 ~ D-30</b></td><td>지난 행사 분석, 세트·한정 상품 기획, 재고 확보 <a class="src" href="https://article-university.qoo10.jp/entry/39" target="_blank" rel="noopener">근거</a><br>참가 조건(전 분기 주문 실적·캔슬율) 채우기 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td><b>D-30 ~ D-1</b></td><td>메가와리 신청, 제외 상품 처리, 공동구매 해제, 「販売可能」 상태 확인 — 모두 신청 마감까지 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a><br><b>가격 모니터링 기간</b>(보통 시작 1~2주 전 7일) 가격 유지 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a><br>모니터링 마지막 날: 스킴 최종 확인 · 특가/기획세트 등록과 딱지 확인 · 인앱 광고·쿠폰 미리 걸기 <span class="tag team">팀 경험</span><br>상품명 앞에 핵심 정보, 검색어 10개 입력 <a class="src" href="https://article-university.qoo10.jp/entry/43" target="_blank" rel="noopener">근거</a><br>Mega AD는 약 10일 전부터, 타임세일은 게재 10일 전 10시부터, 플러스 전시는 당일 17:50까지 입찰 <a class="src" href="https://article-university.qoo10.jp/entry/43" target="_blank" rel="noopener">근거</a><br>팔로워 전용 샵쿠폰 등록 <a class="src" href="https://article-university.qoo10.jp/entry/66" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td><b>행사 중</b></td><td>발송 가능일(보통 3일) 안에 발송, 가격 인상 금지 <a class="src" href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener">근거</a><br>파워랭크업·스마트세일즈 추가 <a class="src" href="https://article-university.qoo10.jp/entry/44" target="_blank" rel="noopener">근거</a><br>인앱 광고 예산은 쿠폰 발행일에 몰아서, 광고비는 매일 자정에 확인·조정 <span class="tag team">팀 경험</span><br>옵션가가 0원으로 원복되지 않았는지 매일 확인(물류 API 자동연동 주의) <span class="tag team">팀 경험</span><br>랭킹은 끝나면 못 보니 마지막 날 캡처 <a class="src" href="https://article-university.qoo10.jp/entry/44" target="_blank" rel="noopener">근거</a></td></tr>
-<tr><td><b>종료 후 1개월</b></td><td>판매가·참고가를 약 300엔 올리고 다음 행사 할인율 적용(다음 모니터링 기간 전에) <span class="tag team">팀 경험</span><br>Analytics로 유입·신규/재구매·검색어 분석 <a class="src" href="https://article-university.qoo10.jp/entry/45" target="_blank" rel="noopener">근거</a><br>팔로워에게 쿠폰 PUSH(주 1회 무료) <a class="src" href="https://article-university.qoo10.jp/entry/45" target="_blank" rel="noopener">근거</a><br>정산 내역 확인 <a class="src" href="https://article-university.qoo10.jp/entry/152" target="_blank" rel="noopener">근거</a></td></tr>
+<tr><td><b>종료 후 1개월</b></td><td>판매가·참고가를 다음 행사 스킴에 맞게 다시 올리기(인상폭은 스킴마다 다름, 다음 모니터링 기간 전에) <span class="tag team">팀 경험</span><br>Analytics로 유입·신규/재구매·검색어 분석 <a class="src" href="https://article-university.qoo10.jp/entry/45" target="_blank" rel="noopener">근거</a><br>팔로워에게 쿠폰 PUSH(주 1회 무료) <a class="src" href="https://article-university.qoo10.jp/entry/45" target="_blank" rel="noopener">근거</a><br>정산 내역 확인 <a class="src" href="https://article-university.qoo10.jp/entry/152" target="_blank" rel="noopener">근거</a></td></tr>
 </table>
 <h2 id="megawari-s2">20% 딱지가 안 붙을 때</h2>
 <div class="warn"><b>행사 전에 그 상품의 구매기록부터 확인하세요.</b> 신청했는데도 구매이력 조건을 못 채워 첫 쿠폰 기간엔 딱지가 안 붙고, 다음 쿠폰 발행일부터 붙은 적이 있어요 <span class="tag team">팀 경험</span><br>
@@ -516,7 +516,7 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <tr><td>메인 자유 영역 (이미지/HTML)</td><td>HTML로 넣으면 Seller Shop Bar 아래. 「모바일 표시 방식」 ON</td><td>배너 권장 686 × 686, 셀러샵 정보 아래</td><td><span class="tag qsm">QSM 도움말 26</span> <a class="src" href="https://article-university.qoo10.jp/entry/190" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td>주목상품 배너</td><td colspan="2">686 × 300 + 상품 6~30개(6개씩 한 페이지). PC는 상품을 따로 등록</td><td><span class="tag qsm">QSM 도움말 26</span></td></tr>
 <tr><td>상품 대표·추가 이미지</td><td colspan="2">권장 800 × 800 (최소 600 × 600), 추가 최대 50장</td><td><span class="tag qsm">QSM 도움말 54</span></td></tr>
-<tr><td>상세 편집도구 이미지</td><td colspan="2">가로 최대 820px, 1장 1MB. 우리는 상세 이미지 폭 1000/800px 기준으로 맞춰요 <span class="tag team">팀 경험</span></td><td><span class="tag qsm">QSM 도움말 56</span></td></tr>
+<tr><td>상세 편집도구 이미지</td><td colspan="2">가로 최대 820px, 1장 1MB. 상세 이미지 폭은 그 상품의 기존 상세 이미지 폭에 맞춰요 <span class="tag team">팀 경험</span></td><td><span class="tag qsm">QSM 도움말 56</span></td></tr>
 </table>
 <p class="note">설정한 크기와 실제 화면 크기가 달라 보일 수 있어요. 기기·해상도, 이미지와 표시 영역의 비율이 다르면 자동으로 늘거나 잘려요 <span class="tag qsm">QSM 도움말 25</span>. 그래서 <b>글자·가격은 가운데에</b> 두고 가장자리는 비워 두세요.</p>
 
@@ -2192,10 +2192,10 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 </table>
 <h2 id="n02-s17">우리 팀 실전 규칙</h2>
 <ul>
-<li>상세페이지 이미지 폭은 1000px/800px 기준으로 맞춘다. 경험 기준 <span class="tag team">팀 규칙</span> <span class="tag qsm">QSM 도움말 view_no 56: 상세 편집도구의 이미지 업로드는 가로 최대 820px·1장 1MB</span></li>
+<li>상세페이지 이미지 폭은 그 상품의 기존 상세 이미지 폭에 맞춘다. 경험 기준 <span class="tag team">팀 규칙</span> <span class="tag qsm">QSM 도움말 view_no 56: 상세 편집도구의 이미지 업로드는 가로 최대 820px·1장 1MB</span></li>
 <li>상세 이미지 작업 중 대표이미지 버튼을 잘못 눌러 대표이미지가 바뀌지 않게 주의한다. 경험 기준 <span class="tag team">팀 규칙</span></li>
 <li>「큐텐 미등록」「판매이력 없음」이라고 말하기 전에 QSM에서 판매중지 상품까지 전체 상태로 검색한다. 판매중지 상품을 놓친 사고가 있었다. 경험 기준 <span class="tag team">팀 규칙</span></li>
-<li>옵션가는 판매가의 ±50%를 넘으면 안 된다(토니모리 모찌세안 옵션가 −1,530엔이 판매가 ±50%를 넘어 QSM 확인이 필요했던 사례). 마이너스 옵션 구조보다 <strong>최저가를 대표가로 두고 플러스 옵션</strong>으로 짜는 게 행사 때 관리가 쉽다. 경험 기준 <span class="tag team">팀 경험</span> <span class="tag qsm">QSM 도움말 view_no 55·38: 옵션 가격은 판매가의 -50%~+50% 범위</span></li>
+<li>옵션가는 판매가의 ±50%를 넘으면 안 된다(옵션가가 ±50%를 넘어 QSM 확인이 필요했던 사례가 있다). 마이너스 옵션 구조보다 <strong>최저가를 대표가로 두고 플러스 옵션</strong>으로 짜는 게 행사 때 관리가 쉽다. 경험 기준 <span class="tag team">팀 경험</span> <span class="tag qsm">QSM 도움말 view_no 55·38: 옵션 가격은 판매가의 -50%~+50% 범위</span></li>
 <li>행사 전에 새로 만든 세트·옵션은 <strong>재고 0</strong>으로 두고 행사 직전에 연다. 품절 처리할 상품은 지우지 않고 재고 0. 경험 기준 <span class="tag team">팀 경험</span></li>
 <li>배송코드·재고·옵션가 등 사소한 값도 고객사 확인 출처와 대조한 뒤 반영한다. 임의값 금지. 경험 기준 <span class="tag team">팀 규칙</span></li>
 </ul>
@@ -2602,7 +2602,7 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <li>행사용 샵쿠폰(조건·할인율은 행사 스킴마다 다름)은 판매자 쿠폰 설정이 아니라 「단골고객 쿠폰(お得意様クーポン)」 이벤트로 만든다. <span class="tag team">팀 규칙</span></li>
 <li>샵쿠폰 조건(몇 엔 이상·몇 %/몇 엔 할인)은 행사 스킴마다 바뀐다. 고정값이 아니라 그때 스킴표대로 만든다. <span class="tag team">팀 규칙</span></li>
 <li>샵쿠폰 사용 문턱은 행사 쿠폰(메가와리 20% 등) 적용 '후' 금액 기준으로 판단한다. 최소금액 없음 = 1엔으로 설정한다. <span class="tag team">팀 규칙</span></li>
-<li>연말세일 참고가는 메가와리 참고가와 같게 고정한다. 참고가가 없거나 판매가보다 낮으면 판매가×1.3. <span class="tag team">팀 규칙</span></li>
+<li>행사 참고가는 스킴에 정해진 대로 넣는다. 스킴에 따로 없으면 지난 메가와리 참고가와 같게 두고, 그것도 없거나 판매가보다 낮으면 판매가×1.3. <span class="tag team">팀 규칙</span></li>
 <li>타임세일 등록: QSM 프로모션 &gt; 「타임세일 &amp; 데일리딜 할인 설정」 (12/8 메뉴 확인). 할인은 상품가의 1% 이상만 등록되고, 1인당 구매 1개로 제한해서 건다. 타임세일은 상품 단위라 그 상품의 모든 옵션에 같이 걸린다. <span class="tag team">팀 경험</span></li>
 <li>행사용 샵쿠폰 위치: QSM 혜택관리 &gt; 「단골고객 쿠폰」 (12/8 메뉴 확인)</li>
 <li>가격 어뷰즈가 걸릴 만한 가격 변경은 사전에 「가격 어뷰즈 사전예외신청」 엑셀로 신청한다. <span class="tag team">팀 규칙</span></li>
@@ -3154,19 +3154,19 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <ol>
 <li><strong>메가와리 20% 쿠폰 딱지가 상품에 안 붙는 경우가 있다. 행사 전에 해당 상품의 구매기록(판매 이력)을 미리 확인한다.</strong> <span class="tag team">팀 규칙</span>
    - 관련 원문: 2026 글은 참가 조건을 "확인 기간(약 3개월)에 상품 주문 이력이 있을 것"이라고 쓰고, QSM 配送管理 「配送中/配送完了」 탭에서 확인하라고 안내한다 <a href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener" class="src">근거</a>. 2023 글은 "판매자 ID 단위 적용, 주문 없는 새 상품도 참가 가능"이라고 했다 <a href="https://article-university.qoo10.jp/entry/01" target="_blank" rel="noopener" class="src">근거</a>. 상품 단위 판매 이력 확인은 원문에 명시된 조건이 아니라 경험 기준이다.
-   - 실제 사례 <span class="tag team">팀 경험</span>: 콤마씨 11월 메가와리. 20% 쿠폰을 신청했지만 구매이력 조건을 못 채워 1차(11/20~24)엔 딱지가 안 붙었고, 2차 쿠폰 발행일 11/25부터 적용됐다. 신상품·판매 적은 상품은 신청 전에 배송관리에서 주문 이력부터 본다.
+   - 실제 사례 <span class="tag team">팀 경험</span>: 20% 쿠폰을 신청했지만 구매이력 조건을 못 채워 첫 쿠폰 기간엔 딱지가 안 붙었고, 다음 쿠폰 발행일부터 적용됐다. 신상품·판매 적은 상품은 신청 전에 배송관리에서 주문 이력부터 본다.
    - 원문에 나온 태그 누락 원인도 같이 확인한다: 제외 처리된 상품 <a href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener" class="src">근거</a>, 공동구매 설정 상품 <a href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener" class="src">근거</a>, 신청 마감 때 「販売可能」이 아니었던 상품 <a href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener" class="src">근거</a>, 가격 인상으로 제외된 상품 <a href="https://article-university.qoo10.jp/entry/183" target="_blank" rel="noopener" class="src">근거</a>.</li>
-<li><strong>메가와리 스킴(판매가·참고가·할인율·「日替わり(히가와리)」)은 하한가를 지키며 짠다. 상세 방법은 <code>qoo10-mega-promo-pricing</code> 스킬을 참고한다.</strong> <span class="tag team">팀 규칙</span></li>
+<li><strong>메가와리 스킴(판매가·참고가·할인율·「日替わり(히가와리)」)은 하한가를 지키며 짠다.</strong> 판매가·참고가·쿠폰 조건은 행사마다 스킴표로 정하고, 고정값으로 외우지 않는다. <span class="tag team">팀 규칙</span></li>
 <li><strong>행사가는 시트가 아니라 QSM 판매중 전 상품을 가격표와 전수 대조해서 확인한다.</strong> <span class="tag team">팀 규칙</span></li>
 <li><strong>판매가·참고가·옵션가 인상은 가격 모니터링(기준) 기간 전에 한 번에 끝낸다.</strong> 기준 기간에 들어간 뒤 올리면 전부 어뷰즈다. 옵션가 인상도 가격 인상이다. <span class="tag team">팀 경험</span></li>
 <li><strong>기준 기간 이후 꼭 올려야 하면 큐텐 MD에게 어뷰즈 사전예외 신청 → 승인 전엔 QSM 가격을 안 바꾼다.</strong> 대상은 QSM 판매중 전 상품을 다시 대조해 한 번에 보낸다. 나눠 보냈다가 MD 내부 마감으로 막힌 적이 있다. <span class="tag team">팀 경험</span></li>
-<li><strong>히가와리 = 하루 한 라인, 그 상품 전 옵션 타임세일 −100엔, 1인당 1개.</strong> QSM 타임세일은 상품가의 1% 이상만 등록되므로 판매가 1만 엔 넘는 상품은 −100엔이 안 된다. <span class="tag team">팀 경험</span></li>
+<li><strong>히가와리 = 하루 한 라인을 타임세일로 추가 할인, 1인당 1개.</strong> 대상·금액은 스킴마다 다르다. QSM 타임세일은 상품가의 1% 이상만 등록되므로 판매가가 높으면 최소 할인액도 커진다(1만 엔이면 100엔 이상). <span class="tag team">팀 경험</span></li>
 <li><strong>인앱 광고 예산은 쿠폰 발행일에 몰아서 쓴다.</strong> <span class="tag team">팀 경험</span></li>
 <li><strong>모니터링(기준) 기간 마지막 날 3가지 점검:</strong> ① 스킴 최종 확인 ② 특가·콜라보·기획세트 상품이 등록됐고 메가와리/메가포 딱지가 붙었는지 ③ 인앱 광고·쿠폰을 미리 걸어 두었는지. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 10/28</small></li>
 <li><strong>행사 중엔 매일 자정에 인앱 광고비를 확인하고 조정한다.</strong> 전일 매출은 QSM 정산관리 → 「판매진행내역」에서 구매자 결제일 기준으로 전날을 검색해 본다. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 메가와리 데일리 양식</small></li>
 <li><strong>데일리 리포트 마감:</strong> 월~목 데이터는 다음 날 12시 전, 금~일 데이터는 월요일 13시 전에 발행. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 9/2</small></li>
 <li><strong>행사 중에도 옵션가를 매일 확인한다.</strong> 물류 시스템의 API 자동연동 때문에 옵션가가 0원으로 원복돼 썸네일·배너 안내가와 실제가가 달라진 적이 있다. 이럴 땐 자동연동부터 끈다. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 8/31</small></li>
-<li><strong>행사가 끝나면 판매가·참고가를 약 300엔 올리고, 다음 행사 할인율을 적용한다.</strong> 다음 행사 모니터링 기간이 시작되기 전에 끝낸다. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 11/20</small></li>
+<li><strong>행사가 끝나면 판매가·참고가를 다음 행사 스킴에 맞게 다시 올린다(인상폭은 스킴마다 다름).</strong> 다음 행사 모니터링 기간이 시작되기 전에 끝낸다. <span class="tag team">팀 경험</span><small class="slk">슬랙 #팀-글로벌-내부논의 11/20</small></li>
 </ol>
 <hr />
 <h2 id="n04-s18">더 읽을 글</h2>
@@ -4965,8 +4965,8 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <p>큐텐대학에는 「인앱플러스」라는 이름의 글이 없다. 우리 팀은 <strong>큐텐 사이트·앱 안에서 돌리는 광고</strong>를 「인앱 광고」라고 부르고, 외부 광고(META·X 등)와 구분한다. <span class="tag team">팀 경험</span></p>
 <ul>
 <li>우리가 주로 쓰는 인앱 광고: <strong>키워드플러스(플러스 전시)</strong>, <strong>파워랭크업</strong>. 행사 땐 Mega AD, 스마트세일즈, 타임세일/데일리딜도 포함 <span class="tag team">팀 경험</span></li>
-<li>성과는 AD Analytics에서 본다. 토니모리 메가와리(11/16~12/2) 예: 광고비 1,222,748 Qcash → 클릭 10,772 → 구매 597건, 광고매출 1,731,149엔, ROAS 141.57% (12/8 AD Analytics 화면)</li>
-<li>예산은 쿠폰 발행일에 몰아서 쓴다 (토니모리 메가와리 2·3탄 발행일에 키워드·파워랭크업 집중). <span class="tag team">팀 경험</span></li>
+<li>성과는 AD Analytics에서 본다: 광고비(Qcash) → 클릭 → 구매 건수 → 광고매출 → ROAS 순서로 본다. <span class="tag team">팀 경험</span></li>
+<li>예산은 쿠폰 발행일에 몰아서 쓴다(발행일에 키워드·파워랭크업 집중). <span class="tag team">팀 경험</span></li>
 <li>회고·보고에 쓰는 인앱 광고비·키워드플러스 유입 같은 QSM 숫자는 화면 캡처를 증빙으로 붙인다. <span class="tag team">팀 경험</span></li>
 <li>키워드 입찰 수정·취소 주의사항은 <a href="#n05">05_광고.md</a> 「우리 팀 실전 규칙」 참고.</li>
 </ul>
@@ -5152,7 +5152,7 @@ function answerCard(box,ansText,c,reason,others){
 }
 // 자주 묻는 질문은 사람이 쓴 두 문장 답
 const CUR=[
- {k:['참고가'],a:'행사 참고가는 지난 메가와리 참고가와 같게 고정해요. 참고가가 없거나 판매가보다 낮으면 판매가 × 1.3으로 넣어요(우리 팀 기준).',p:'price',h:'규칙 1',w:'판매가·하한가·이번 스킴 샵쿠폰 조건을 넣으면 최종 체감가와 타임세일을 얼마까지 녹일 수 있는지 바로 계산해 주는 계산기가 있어요.'},
+ {k:['참고가'],a:'참고가는 행사 스킴에 정해진 대로 넣어요. 스킴에 따로 없으면 지난 메가와리 참고가와 같게 두고, 그것도 없거나 판매가보다 낮으면 판매가 × 1.3으로 넣어요(우리 팀 기준).',p:'price',h:'규칙 1',w:'판매가·하한가·이번 스킴 샵쿠폰 조건을 넣으면 최종 체감가와 타임세일을 얼마까지 녹일 수 있는지 바로 계산해 주는 계산기가 있어요.'},
  {k:['가격','올'],a:'가격 인상은 행사 시작 1~2주 전의 7일(가격 모니터링 기간)이 시작되기 전에 한 번에 끝내야 해요. 그 뒤에 올리면 그 상품은 행사에서 바로 빠지고, 꼭 올려야 하면 MD 어뷰즈 사전예외 승인부터 받아요.',p:'price',h:'규칙 2',w:'타임세일을 지우거나 옵션가를 올리는 것도 "인상"으로 잡히는 경우와, 사전예외 신청을 한 번에 모아 보내야 하는 이유가 있어요.'},
  {k:['옵션'],a:'옵션 추가금은 판매가의 −50% ~ +50% 안에서만 넣을 수 있어요. 마이너스 옵션보다 제일 싼 구성을 대표가로 두고 플러스 옵션으로 짜면 행사 때 관리가 쉬워요.',p:'price',h:'규칙 4',w:'옵션가를 올리면 가격 인상으로 잡히는 규칙(규칙 2)과 행사 전 옵션 구성 팁이 같이 있어요.'},
  {k:['쿠폰','기준'],a:'샵쿠폰 조건(몇 엔 이상·몇 % 할인)은 행사 스킴마다 달라서, 그때 스킴표대로 넣어요. 문턱은 메가와리 20% 같은 행사 쿠폰이 적용된 뒤 금액으로 판단하고, 최소금액이 없으면 1엔이에요.',p:'price',h:'규칙 5',w:'메가쿠폰·SHOP 상품쿠폰·카트쿠폰이 각각 어떤 가격에 붙는지 순서와, 할인액 반올림 예시(2,514엔 → 251엔)가 있어요.'},
@@ -5172,13 +5172,13 @@ const CUR=[
  {k:['매출'],a:'어제 매출은 Analytics → 거래현황에서 거래금액·거래량으로 봐요. 행사 데일리 보고용 전일 매출은 정산관리 → 판매진행내역에서 구매자 결제일 기준으로 전날을 검색해요.',p:'where',h:null,w:'유입·전환·신규 고객·광고 성과까지 "보고 싶은 것 → 메뉴" 표가 있어요.'},
  {k:['문의'],a:'큐텐에 직접 문의하려면 QSM 문의/기타 → 「큐텐에 문의하기」로 가요. 고객 문의·리뷰·공지도 같은 문의/기타 메뉴에 있어요.',p:'where',h:null,w:'QSM 왼쪽 메뉴마다 무엇을 하는지와 자주 찾는 화면 경로 표가 있어요.'},
  {k:['쿠폰','적용'],a:'샵쿠폰이 다운로드는 되는데 장바구니에서 적용이 안 되면, 겹치는 새 쿠폰을 정리하고 상품 하나로 테스트해요. 새로 만든 쿠폰은 적용 시작 시각이 뒤로 잡힐 수 있으니 그것도 확인하세요.',p:'mistakes',h:'우리 팀이',w:'우리 팀이 실제로 겪은 실수들과 각각 어떻게 막았는지가 표로 있어요.'},
- {k:['끝나','가격'],a:'행사가 끝나면 판매가·참고가를 약 300엔 올리고 다음 행사 할인율을 적용해요. 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'},
+ {k:['끝나','가격'],a:'행사가 끝나면 판매가·참고가를 다음 행사 스킴에 맞게 다시 올려요(인상폭은 스킴마다 달라요). 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'},
  {k:['샵소재'],a:'셀러샵 커버는 모바일 750 × 180, PC 980 × 150이에요. 기기마다 늘거나 잘릴 수 있으니 글자는 가운데에 두고, 바꾼 뒤엔 PC 브라우저와 큐텐 앱 둘 다에서 확인해요.',p:'shop',h:'사이즈',w:'로고·주목상품 배너·상세 이미지 사이즈 표와, PC에만/모바일에만 보이는 영역, 바꾼 뒤 체크리스트가 있어요.'},
  {k:['사이즈'],a:'셀러샵 커버는 모바일 750 × 180, PC 980 × 150, 로고 220 × 220이에요. 상품 대표 이미지는 권장 800 × 800(최소 600 × 600)이에요.',p:'shop',h:'사이즈',w:'주목상품 배너(686 × 300)·자유 영역·상세 이미지까지 자리별 사이즈 표가 있어요.'},
  {k:['스페셜'],a:'Q스페셜은 프로모션 → Qspecial Studio에서 만들고, 게재기간은 최대 3개월이에요. 셀러샵 메인의 Q스페셜 영역은 모바일에서만 보이니 큐텐 앱으로 꼭 확인해요.',p:'shop',h:'큐스페셜',w:'만들기 → 상품·샵 배너 붙이기 → 셀러샵 메인에 걸기까지 순서와 「Go」로 PC·모바일 미리보는 법이 있어요.'},
  {k:['모바일'],a:'Q스페셜 영역·샵 소개는 모바일에서만, 스토어 메뉴바·추천 검색어는 PC에서만 보여요. 소재를 바꾼 뒤엔 PC 브라우저와 큐텐 앱 둘 다 열어 확인해요.',p:'shop',h:'PC에만',w:'PC/모바일 표시 차이 표와 바꾼 뒤 확인 체크리스트가 있어요.'},
- {k:['끝나'],a:'행사가 끝나면 판매가·참고가를 약 300엔 올리고 다음 행사 할인율을 적용해요. 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'},
- {k:['종료'],a:'행사가 끝나면 판매가·참고가를 약 300엔 올리고 다음 행사 할인율을 적용해요. 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'}];
+ {k:['끝나'],a:'행사가 끝나면 판매가·참고가를 다음 행사 스킴에 맞게 다시 올려요(인상폭은 스킴마다 달라요). 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'},
+ {k:['종료'],a:'행사가 끝나면 판매가·참고가를 다음 행사 스킴에 맞게 다시 올려요(인상폭은 스킴마다 달라요). 다음 행사 가격 모니터링 기간이 시작되기 전에 끝내야 해요.',p:'megawari',h:'D-역산',w:'종료 후 1개월 동안 할 분석·쿠폰 PUSH·정산 확인까지 시점별 표가 있어요.'}];
 function curated(q){const n=q.replace(/\s+/g,' ');let best=null,bl=0;CUR.forEach(x=>{if(x.k.every(k=>n.includes(k))){const l=x.k.join('').length;if(l>bl){bl=l;best=x}}});return best}
 function chunkOf(x){return chunks.find(c=>c.pid===x.p&&(!x.h||(c.head||'').includes(x.h)))||chunks.find(c=>c.pid===x.p)}
 function renderHits(box,q,hits){
