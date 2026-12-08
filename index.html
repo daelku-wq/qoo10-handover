@@ -55,7 +55,7 @@ blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--line);colo
 .warn{background:var(--warn);border:2px solid var(--warn-line);border-radius:12px;padding:14px 16px;margin:12px 0}
 .calc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:8px 0 10px}
 .calc label{font-weight:700}
-.calc input{font:inherit;width:130px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin:0 4px}
+.calc input,.calc select{font:inherit;width:130px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin:0 4px}
 .calc-out{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:12px 0 8px}
 .calc-out div{background:var(--bg);border-radius:10px;padding:10px 12px;line-height:1.4;font-size:16px}
 .calc-out b{display:block;font-size:22px;margin-top:2px}
@@ -69,7 +69,7 @@ blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--line);colo
 .cpn{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--bg)}
 .cpn>b{display:block;font-size:16px}.cpn>small{display:block;color:var(--sub);font-size:13px;margin:2px 0 8px}
 .cpr{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:16px;margin-bottom:6px}
-.cpr input{width:110px}.cpr input.sm{width:64px}
+.cpr input{width:110px}.cpr input.sm{width:64px}.cpr select{width:auto}
 .cdel{border:0;background:none;color:var(--sub);font-size:14px}
 #cpAdd{border:1px dashed var(--acc);background:none;color:var(--acc);border-radius:14px;padding:3px 12px;font-size:14px}
 .calc-out small,.calc>small{color:var(--sub)}
@@ -385,7 +385,7 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <tr><td>참고가 (参考価格)</td><td>할인 전 가격처럼 보여 주는 값. 앱에선 참고가 대비 할인율로 표시돼요 <a class="src" href="https://article-university.qoo10.jp/entry/69" target="_blank" rel="noopener">근거</a>. <a href="#price">설정 규칙</a></td></tr>
 <tr><td>타임세일 / 데일리딜</td><td>판매가에서 바로 깎아 주는 할인(일본어 タイムセール / 今日の特価=오늘의 특가). 판매가의 1% 이상이어야 등록돼요 <a class="src" href="https://article-university.qoo10.jp/entry/98" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td>히가와리 (日替わり)</td><td>행사 중 하루씩 돌아가며 한 라인만 추가 할인하는 것. 우리는 타임세일 −100엔, 1인 1개로 걸어요 <span class="tag team">팀 경험</span></td></tr>
-<tr><td>샵쿠폰 / 단골고객 쿠폰</td><td>판매자가 부담하는 쿠폰. 행사용 3/5/7% 쿠폰은 혜택관리 → 「단골고객 쿠폰」으로 만들어요 <span class="tag team">팀 경험</span></td></tr>
+<tr><td>샵쿠폰 / 단골고객 쿠폰</td><td>판매자가 부담하는 쿠폰. 행사용 샵쿠폰(조건·할인율은 행사 스킴마다 달라요)은 혜택관리 → 「단골고객 쿠폰」으로 만들어요 <span class="tag team">팀 경험</span></td></tr>
 <tr><td>메가와리 (メガ割)</td><td>연 4회 큰 세일. 20% 쿠폰을 큐텐과 판매자가 같이 부담, 사전 신청 필요 <a class="src" href="https://university.qoo10.jp/faq/" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td>메가포 (メガポ)</td><td>매월 열리는 포인트 환원 세일 <a class="src" href="https://university.qoo10.jp/entry-guide/" target="_blank" rel="noopener">근거</a></td></tr>
 <tr><td>카트쿠폰</td><td>큐텐이 부담하는 쿠폰. 메가쿠폰과는 같이 못 써요 <span class="tag qsm">QSM 도움말 375</span></td></tr>
@@ -427,10 +427,10 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <div class="crow">
 <label>판매가 <input id="cp" type="number" inputmode="numeric" min="1" value="2980"> 엔</label>
 <label>하한가 <input id="cf" type="number" inputmode="numeric" min="0" value="2000"> 엔</label>
-<label>행사 쿠폰 <input id="cm" type="number" inputmode="numeric" min="0" max="50" value="20" class="sm"> %</label>
+<label>행사 쿠폰 <small>(메가와리 20%, 행사 없으면 0)</small> <input id="cm" type="number" inputmode="numeric" min="0" max="50" value="20" class="sm"> %</label>
 <label>타임세일 <input id="ct" type="number" inputmode="numeric" min="0" value="0"> 엔 할인</label>
 </div>
-<div class="cpn"><b>이번 스킴 샵쿠폰</b><small>스킴마다 바뀌니 이번 행사 조건을 넣으세요. 여러 개면 손님이 고를 수 있는 것 중 할인이 가장 큰 걸로 계산해요.</small>
+<div class="cpn"><b>이번 스킴 샵쿠폰</b><small>조건·할인은 행사마다 바뀌어요. 이번 스킴표에 있는 대로 「몇 엔 이상 → 몇 % 또는 몇 엔 할인」을 줄마다 넣으세요. 최소금액이 없으면 1엔. 여러 개면 손님이 받을 수 있는 것 중 할인이 가장 큰 걸로 계산해요.</small>
 <div id="cpRows"></div><button type="button" id="cpAdd">+ 쿠폰 조건 추가</button></div>
 <div class="calc-out" id="calcOut"></div>
 <small>순서: 판매가 → 타임세일 → 행사 쿠폰(타임세일 적용가 기준, 반올림) → 샵쿠폰(행사 쿠폰 적용 후 금액으로 문턱 판단). 샵쿠폰 할인액 반올림은 추정이에요. 참고가 ×1.3은 팀 경험, 나머지는 큐텐 규칙이에요. 실제 등록 전에는 고객사가 확인한 가격표와 꼭 대조하세요.</small>
@@ -452,7 +452,8 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <h2 id="price-s5">규칙 5. 쿠폰은 어떤 가격에 붙나</h2>
 <ul><li>메가쿠폰(20%)과 SHOP 상품쿠폰은 타임세일이 적용된 가격 기준, SHOP 카트쿠폰은 메가쿠폰 적용 후 금액 기준이에요 <span class="tag qsm">QSM 도움말 375</span></li>
 <li>메가쿠폰 할인액은 반올림해요(2,514엔 → 251엔) <span class="tag qsm">QSM 도움말 375</span></li>
-<li>샵쿠폰 사용 문턱(예: 「1,000엔 이상 5%」의 1,000엔)은 20% 적용 <b>후</b> 금액으로 판단해요. 최소금액이 없으면 1엔으로 넣어요 <span class="tag team">팀 경험</span></li></ul>
+<li>샵쿠폰 조건(몇 엔 이상·몇 % 또는 몇 엔 할인)은 <b>행사 스킴마다 달라요</b>. 고정값으로 외우지 말고 그때 스킴표대로 만들고, 위 계산기에도 그대로 넣어 확인해요 <span class="tag team">팀 경험</span></li>
+<li>샵쿠폰 사용 문턱은 행사 쿠폰(메가와리 20% 등)이 적용된 <b>후</b> 금액으로 판단해요. 최소금액이 없으면 1엔으로 넣어요 <span class="tag team">팀 경험</span></li></ul>
 <p>더 자세히: <a href="#n03">원본 노트 03 가격·쿠폰·할인</a> · <a href="#n04">04 메가와리·메가포</a></p>
 <div class="pager"><a class="pv" href="#powerrank"><small>이전</small>파워랭크업</a><a class="nx" href="#megawari"><small>다음 단계</small>메가와리·메가포 일정</a></div></article><article class="page" id="p-megawari" data-title="메가와리·메가포 일정" hidden><div class="crumb"><a href="#home/home-map">운영 지도</a> › <span>4·5 행사 준비</span></div><h1>메가와리·메가포 일정</h1><p class="lead">행사일(D)부터 거꾸로 세서 언제 무엇을 하는지 보는 표예요.</p>
 <table class="cmp"><tr><th></th><th>메가와리</th><th>메가포</th></tr>
@@ -2598,8 +2599,9 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 <h2 id="n03-s18">우리 팀 실전 규칙</h2>
 <p>경험 기준 <span class="tag team">팀 규칙</span></p>
 <ul>
-<li>행사용 3/5/7% 샵쿠폰은 판매자 쿠폰 설정이 아니라 「단골고객 쿠폰(お得意様クーポン)」 이벤트로 만든다. <span class="tag team">팀 규칙</span></li>
-<li>샵쿠폰 사용 문턱(예: 「1,000엔 이상 5%」의 1,000엔)은 메가와리 20% 적용 '후' 금액 기준으로 판단한다. 최소금액 없음 = 1엔으로 설정한다. <span class="tag team">팀 규칙</span></li>
+<li>행사용 샵쿠폰(조건·할인율은 행사 스킴마다 다름)은 판매자 쿠폰 설정이 아니라 「단골고객 쿠폰(お得意様クーポン)」 이벤트로 만든다. <span class="tag team">팀 규칙</span></li>
+<li>샵쿠폰 조건(몇 엔 이상·몇 %/몇 엔 할인)은 행사 스킴마다 바뀐다. 고정값이 아니라 그때 스킴표대로 만든다. <span class="tag team">팀 규칙</span></li>
+<li>샵쿠폰 사용 문턱은 행사 쿠폰(메가와리 20% 등) 적용 '후' 금액 기준으로 판단한다. 최소금액 없음 = 1엔으로 설정한다. <span class="tag team">팀 규칙</span></li>
 <li>연말세일 참고가는 메가와리 참고가와 같게 고정한다. 참고가가 없거나 판매가보다 낮으면 판매가×1.3. <span class="tag team">팀 규칙</span></li>
 <li>타임세일 등록: QSM 프로모션 &gt; 「타임세일 &amp; 데일리딜 할인 설정」 (12/8 메뉴 확인). 할인은 상품가의 1% 이상만 등록되고, 1인당 구매 1개로 제한해서 건다. 타임세일은 상품 단위라 그 상품의 모든 옵션에 같이 걸린다. <span class="tag team">팀 경험</span></li>
 <li>행사용 샵쿠폰 위치: QSM 혜택관리 &gt; 「단골고객 쿠폰」 (12/8 메뉴 확인)</li>
@@ -5014,10 +5016,10 @@ const cp=document.getElementById('cp'),co=document.getElementById('calcOut');
 const yen=n=>Math.round(n).toLocaleString('ko-KR')+'엔';
 const cpRows=document.getElementById('cpRows');
 function addCp(min,pct){const r=document.createElement('div');r.className='cpr';
-  r.innerHTML='<input type="number" inputmode="numeric" min="0" class="cmin"> 엔 이상 <input type="number" inputmode="numeric" min="0" max="100" class="cpct sm"> % 할인 <button type="button" class="cdel" aria-label="이 조건 지우기">✕</button>';
-  r.querySelector('.cmin').value=min;r.querySelector('.cpct').value=pct;r.querySelector('.cdel').onclick=()=>{r.remove();calc()};cpRows.appendChild(r)}
-function shop(amount){let best=null;cpRows.querySelectorAll('.cpr').forEach(r=>{const m=Math.max(1,+r.querySelector('.cmin').value||1),pc=+r.querySelector('.cpct').value||0;
-  if(pc>0&&amount>=m){const d=Math.round(amount*pc/100);if(!best||d>best.d)best={d,m,pc}}});return best}
+  r.innerHTML='<input type="number" inputmode="numeric" min="0" class="cmin" placeholder="예 1000"> 엔 이상 <input type="number" inputmode="numeric" min="0" class="cpct sm" placeholder="예 5"> <select class="cunit" aria-label="할인 단위"><option value="%">% 할인</option><option value="y">엔 할인</option></select> <button type="button" class="cdel" aria-label="이 조건 지우기">✕</button>';
+  r.querySelector('.cmin').value=min;r.querySelector('.cpct').value=pct;r.querySelector('.cunit').onchange=calc;r.querySelector('.cdel').onclick=()=>{r.remove();calc()};cpRows.appendChild(r)}
+function shop(amount){let best=null;cpRows.querySelectorAll('.cpr').forEach(r=>{const m=Math.max(1,+r.querySelector('.cmin').value||1),pc=+r.querySelector('.cpct').value||0,y=r.querySelector('.cunit').value==='y';
+  if(pc>0&&amount>=m){const d=Math.min(amount,y?Math.round(pc):Math.round(amount*pc/100));if(!best||d>best.d)best={d,m,pc,y}}});return best}
 function final(p,t,mPct){const ts=p-t,mc=Math.round(ts*mPct/100),after=ts-mc,sc=shop(after);return{ts,mc,after,sc,fin:after-(sc?sc.d:0)}}
 function calc(){
   if(!co)return;co.textContent='';
@@ -5036,13 +5038,13 @@ function calc(){
    ['최종 체감가',yen(now.fin),ok?'ok':'bad',ok?'하한가보다 '+yen(now.fin-floor)+' 여유':'하한가보다 '+yen(floor-now.fin)+' 낮아요'],
    ['타임세일로 녹일 수 있는 금액',tsTxt,tsCls,'하한가 '+yen(floor)+' 기준, 타임세일은 판매가의 1%('+yen(minTs)+') 이상만 등록돼요'],
    ['행사 쿠폰 '+mPct+'% 후 금액',yen(now.after),'','쿠폰 '+yen(now.mc)+' · 이 금액으로 샵쿠폰 문턱을 판단해요'],
-   ['적용되는 샵쿠폰',now.sc?yen(now.sc.d)+' 할인':'적용 없음','',now.sc?yen(now.sc.m)+' 이상 '+now.sc.pc+'% 조건':'조건 금액에 못 미치거나 쿠폰 없음'],
+   ['적용되는 샵쿠폰',now.sc?yen(now.sc.d)+' 할인':'적용 없음','',now.sc?yen(now.sc.m)+' 이상 '+(now.sc.y?yen(now.sc.pc):now.sc.pc+'%')+' 할인 조건':'조건 금액에 못 미치거나 쿠폰 없음'],
    ['참고가 (×1.3, 팀 경험)',yen(Math.round(p*1.3)),'',''],
    ['옵션 추가금 범위 (±50%)','−'+yen(half)+' ~ +'+yen(half),'','']];
   if(t&&t<minTs)rows[1][3]='지금 입력한 타임세일 '+yen(t)+'은 1% 미만이라 등록이 안 돼요';
   rows.forEach(([k,v,c,sm])=>{const d=document.createElement('div');if(c)d.className=c;d.append(k);const b=document.createElement('b');b.textContent=v;d.appendChild(b);if(sm){const x=document.createElement('small');x.textContent=sm;d.appendChild(x)}co.appendChild(d)});
 }
-if(cp){addCp(1000,5);document.getElementById('cpAdd').onclick=()=>{addCp('','');calc()};document.getElementById('calc').addEventListener('input',calc);calc()}
+if(cp){addCp('','');document.getElementById('cpAdd').onclick=()=>{addCp('','');calc()};document.getElementById('calc').addEventListener('input',calc);calc()}
 
 // 검색 색인 (홈 제외, h2/h3 단위)
 const chunks=[];
@@ -5153,7 +5155,7 @@ const CUR=[
  {k:['참고가'],a:'행사 참고가는 지난 메가와리 참고가와 같게 고정해요. 참고가가 없거나 판매가보다 낮으면 판매가 × 1.3으로 넣어요(우리 팀 기준).',p:'price',h:'규칙 1',w:'판매가·하한가·이번 스킴 샵쿠폰 조건을 넣으면 최종 체감가와 타임세일을 얼마까지 녹일 수 있는지 바로 계산해 주는 계산기가 있어요.'},
  {k:['가격','올'],a:'가격 인상은 행사 시작 1~2주 전의 7일(가격 모니터링 기간)이 시작되기 전에 한 번에 끝내야 해요. 그 뒤에 올리면 그 상품은 행사에서 바로 빠지고, 꼭 올려야 하면 MD 어뷰즈 사전예외 승인부터 받아요.',p:'price',h:'규칙 2',w:'타임세일을 지우거나 옵션가를 올리는 것도 "인상"으로 잡히는 경우와, 사전예외 신청을 한 번에 모아 보내야 하는 이유가 있어요.'},
  {k:['옵션'],a:'옵션 추가금은 판매가의 −50% ~ +50% 안에서만 넣을 수 있어요. 마이너스 옵션보다 제일 싼 구성을 대표가로 두고 플러스 옵션으로 짜면 행사 때 관리가 쉬워요.',p:'price',h:'규칙 4',w:'옵션가를 올리면 가격 인상으로 잡히는 규칙(규칙 2)과 행사 전 옵션 구성 팁이 같이 있어요.'},
- {k:['쿠폰','기준'],a:'샵쿠폰 사용 문턱(예: 「1,000엔 이상 5%」의 1,000엔)은 메가와리 20% 쿠폰이 적용된 뒤 금액으로 판단해요. 최소금액이 없으면 1엔으로 넣어요.',p:'price',h:'규칙 5',w:'메가쿠폰·SHOP 상품쿠폰·카트쿠폰이 각각 어떤 가격에 붙는지 순서와, 할인액 반올림 예시(2,514엔 → 251엔)가 있어요.'},
+ {k:['쿠폰','기준'],a:'샵쿠폰 조건(몇 엔 이상·몇 % 할인)은 행사 스킴마다 달라서, 그때 스킴표대로 넣어요. 문턱은 메가와리 20% 같은 행사 쿠폰이 적용된 뒤 금액으로 판단하고, 최소금액이 없으면 1엔이에요.',p:'price',h:'규칙 5',w:'메가쿠폰·SHOP 상품쿠폰·카트쿠폰이 각각 어떤 가격에 붙는지 순서와, 할인액 반올림 예시(2,514엔 → 251엔)가 있어요.'},
  {k:['딱지'],a:'행사 전에 그 상품의 구매기록부터 확인하세요. 구매이력 조건을 못 채우면 신청해도 첫 쿠폰 기간엔 딱지가 안 붙고 다음 쿠폰 발행일부터 붙어요.',p:'megawari',h:'20% 딱지',w:'제외 처리·공동구매·「販売可能」 아님·가격 인상 등 딱지가 빠지는 다른 원인 4가지와 배송관리에서 주문 이력 보는 위치가 있어요.'},
  {k:['메가와리','신청'],a:'QSM 프로모션 → 메가할인 프로모션에서 「신청」「동의」에 체크하고 저장하면 돼요. 저장 뒤 「신청완료」로 바뀌었는지 꼭 확인하세요.',p:'megawari',h:'메가와리·메가포 일정',w:'메가포 신청 경로와, 신청 마감까지 끝내야 할 제외 상품·공동구매 해제 같은 D-30 할 일이 같이 있어요.'},
  {k:['한 달 전'],a:'D-30부터 신청 마감까지 메가와리 신청, 제외 상품 처리, 공동구매 해제, 「販売可能」 상태 확인을 끝내요. 행사 1~2주 전 7일은 가격 모니터링 기간이라 가격을 올리면 안 돼요.',p:'megawari',h:'D-역산',w:'D-90부터 종료 후 1개월까지 시점별 할 일 표와, 모니터링 마지막 날 점검 3가지(우리 팀 경험)가 있어요.'},
