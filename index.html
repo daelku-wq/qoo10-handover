@@ -39,8 +39,9 @@ h1{font-size:48px;font-weight:400;line-height:1.25;margin:0 0 12px;letter-spacin
 .lead{color:var(--sub);font-size:24px;line-height:1.5;margin:0 0 28px}
 h2{font-size:24px;font-weight:700;margin:40px 0 12px;padding-top:14px;border-top:2px solid var(--pink)}
 h3{font-size:20px;margin:26px 0 8px}
-table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px;background:var(--panel);display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px}
+td{background:var(--panel)}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:middle}
 th{background:var(--acc-soft);white-space:nowrap}
 td:first-child{min-width:110px}
 code{background:var(--acc-soft);padding:1px 5px;border-radius:4px;font-size:.92em}
@@ -90,16 +91,16 @@ body.home .askbar{display:none}
 body.home main{padding:0 16px 80px}
 body.home .page{max-width:none}
 /* 라이브러리: 큰 제목 + 팬톤 컬러칩 표지(모두 같은 크기) */
-.lib{max-width:1180px;margin:110px auto 0;padding:0 8px}
+.lib{max-width:980px;margin:110px auto 0}
 .libhead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
-h2.giant{font-size:clamp(76px,15vw,196px);line-height:.82;font-weight:500;letter-spacing:-.055em;margin:0;padding:0;border:0;color:var(--ink)}
+h2.giant{font-size:clamp(76px,13vw,168px);line-height:.82;font-weight:500;letter-spacing:-.055em;margin:0;padding:0;border:0;color:var(--ink)}
 .libhead p{margin:0 0 10px;font-size:15px;color:var(--sub);line-height:1.5;text-align:right}
 .lfil{display:flex;flex-wrap:wrap;gap:6px;margin:34px 0 28px}
 .lfil button{display:flex;align-items:center;gap:7px;border:0;background:var(--panel);color:var(--ink);border-radius:16px;padding:6px 13px;font-size:13px}
 .lfil button:before{content:"";width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor}
 .lfil button.on{background:var(--ink);color:var(--bg)}
 .lfil button.on:before{background:var(--acc);border-color:var(--acc)}
-.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 26px}
+.lgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px}
 .lc{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
 .lc[hidden]{display:none}
 .chip{perspective:1200px}
@@ -108,7 +109,7 @@ h2.giant{font-size:clamp(76px,15vw,196px);line-height:.82;font-weight:500;letter
 .face{backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;border:1px solid #D9D2D5;box-shadow:0 1px 2px rgba(0,0,0,.06)}
 .sw{aspect-ratio:1/1;background:var(--c)}
 .cl{display:flex;flex-direction:column;padding:16px 16px 18px;color:#1E1E1E}
-.cl b{font-size:28px;font-weight:800;line-height:1.15;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cl b{font-size:25px;font-weight:800;line-height:1.15;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cl .sm{font:600 13px/1.3 "Helvetica Neue",Arial,sans-serif;color:#6B6468;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .back{position:absolute;inset:0;transform:rotateY(180deg);background:var(--c);border-color:transparent;display:flex;flex-direction:column;padding:24px 22px;color:var(--t);box-shadow:0 14px 30px rgba(62,74,82,.18)}
 .back small{font-size:13px;font-weight:700;letter-spacing:.02em;opacity:.85;background:rgba(255,255,255,.3);align-self:flex-start;padding:3px 10px;border-radius:12px}
@@ -123,7 +124,7 @@ h2.giant{font-size:clamp(76px,15vw,196px);line-height:.82;font-weight:500;letter
 body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc(100vh - 57px);background:var(--panel);box-shadow:4px 0 20px rgba(0,0,0,.15)}
 .hero{max-width:980px;margin:0 auto;padding:110px 0 30px;position:relative}
 .hero:before{content:"";position:absolute;left:50%;top:40px;width:min(900px,100vw);height:520px;transform:translateX(-50%);background:radial-gradient(closest-side,#FBDCE6,transparent);z-index:-1}
-.bubble{position:relative;max-width:860px;margin:0 auto;background:var(--panel);border-radius:40px;padding:92px 48px 40px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--line)}
+.bubble{position:relative;max-width:980px;margin:0 auto;background:var(--panel);border-radius:40px;padding:92px 48px 40px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--line)}
 .ava{position:absolute;top:-78px;left:50%;transform:translateX(-50%);width:156px;height:156px;border-radius:50%;border:7px solid var(--panel);box-shadow:0 6px 24px rgba(120,80,95,.18);background:#fff}
 .hi{display:inline-block;margin:0 0 14px;background:var(--pink);color:#4A2E38;font-weight:700;font-size:16px;padding:4px 14px;border-radius:20px}
 .h1{font-size:72px;font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:0;border:0;padding:0;color:var(--ink)}
@@ -142,20 +143,21 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 .cats button em{font-style:normal;font-size:22px}
 .cats button.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
 .pop{max-width:980px;margin:44px auto 0}
-.pop-h{font-size:24px;border:0;margin:0 0 30px;padding:0;font-weight:800}
+.pop-h{font-size:24px;border:0;margin:0 0 40px;padding:0;font-weight:800;text-align:center}
 .qcards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .qc{position:relative;text-align:center;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:24px;padding:38px 16px 18px;line-height:1.45;box-shadow:0 4px 16px rgba(120,80,95,.07)}
 .qc:hover{border-color:var(--acc);transform:translateY(-2px);transition:transform .15s}
 .qc em{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--acc-soft);border:3px solid var(--panel);display:grid;place-items:center;font-style:normal;font-size:20px}
 .qc b{display:block;font-size:20px;margin-bottom:6px}
 .qc span{font-size:16px;color:var(--sub)}
-#heroResults{text-align:left;max-width:860px;margin:28px auto 0}
+#heroResults{text-align:left;max-width:980px;margin:28px auto 0}
 #heroResults:empty{display:none}
 .ans-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:18px}
 .ans-card .lbl{font-size:16px;font-weight:800;color:var(--acc);margin-bottom:6px;display:flex;justify-content:space-between}
 .ans-card .lbl button{border:0;background:none;color:var(--sub);font-size:13px}
 .answer{white-space:pre-wrap;line-height:1.75}
 .answer.wait{color:var(--sub)}
+.refine{font-size:13px;color:var(--sub);margin-bottom:8px}
 .used{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px}
 .used a{border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:0 8px;text-decoration:none}
 .gobox{display:flex;flex-direction:column;gap:4px;margin-top:16px;padding:16px 20px;border-radius:18px;background:var(--acc-soft);text-decoration:none;color:var(--ink);text-align:left;border:1px solid transparent;transition:border-color .15s,transform .15s}
@@ -230,6 +232,8 @@ body.menu nav{display:block;position:fixed;top:57px;left:0;z-index:9;height:calc
 .rclose{float:right;border:0;background:none;color:var(--sub);font-size:13px}
 
 @media (max-width:820px){
+ table{display:block;overflow-x:auto}
+
  .lgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
  .lib{margin-top:70px}
  .libhead p{text-align:left}
@@ -5095,7 +5099,8 @@ async function runAsk(box,q,hits){
   let ctxHits=hits.length>=3?hits:hits.concat(chunks.filter(c=>c.pid==='words'||c.pid==='day1').slice(0,3));
   let ctx='',used=[];
   for(const c of ctxHits.slice(0,8)){const piece='### ['+(used.length+1)+'] '+c.title+'\n'+c.raw.trim().slice(0,2600)+'\n\n';if(ctx.length+piece.length>16000)break;ctx+=piece;used.push(c)}
-  const wait=answerCard(box,'노트를 읽는 중…');wait.classList.add('wait');
+  const card=box.querySelector('.ans-card'),st=el('div','refine','Claude가 노트를 다시 읽고 다듬는 중…');if(card)card.prepend(st);
+  const timer=setTimeout(()=>busy&&busy.abort(),30000);
   const prompt='너는 큐텐(Qoo10 JP) 운영팀 선배다. 큐텐을 처음 맡은 팀 신입의 질문에 아래 [노트]만 근거로 한국어로 답해라.\n'+
    '- 답은 딱 두 문장. 첫 문장에 결론(숫자·메뉴 경로는 노트 그대로), 둘째 문장에 꼭 알아야 할 조건이나 주의점. 목록·제목·번호·괄호 근거 표시 금지.\n'+
    '- 노트에 없으면 "노트에 없어요. QSM 도움말이나 팀에 확인하세요."라고만 써라.\n'+
@@ -5103,22 +5108,21 @@ async function runAsk(box,q,hits){
   const split=t=>{const m=t.split(/\n?\s*보러가기\s*[:：]/);return [m[0].trim(),m[1]||'']};
   btnAsk.disabled=true;
   try{
-    const r=await ask(prompt,{signal:busy.signal,cache:false,modelTier:'default',onText:({text})=>{wait.classList.remove('wait');fmt(wait,split(text)[0])}});
+    const r=await ask(prompt,{signal:busy.signal,cache:false,modelTier:'default',onText:()=>{}});
     const [a,g]=split(r.text||'');const m=g.match(/\[(\d+)\]\s*(.+)/);
     const c=m&&used[+m[1]-1]||hits[0];const reason=m?m[2].trim():(c?why(c,[]):'');
+    if(!a){st.remove();return}
     box.textContent='';answerCard(box,a,c,reason,hits.filter(x=>x!==c).filter((x,i,arr)=>arr.findIndex(y=>link(y)===link(x))===i&&link(x)!==link(c)).slice(0,2));
   }catch(err){
-    const code=err&&err.code;
-    if(code==='not_granted'){ask=null;box.textContent='';renderHits(box,q,hits)}
-    else if(code==='rate_limited'){box.textContent='';renderHits(box,q,hits)}
-    else if(!(err&&err.name==='AbortError')){box.textContent='';renderHits(box,q,hits)}
-  }finally{btnAsk.disabled=false}
+    if(err&&err.code==='not_granted')ask=null;
+    st.remove();
+  }finally{clearTimeout(timer);btnAsk.disabled=false}
 }
 function go(box,q,withAsk){
   q=q.trim();if(!q)return;box.textContent='';
   if(box===R){const x=el('button','rclose','닫기 ✕');x.type='button';x.onclick=()=>R.classList.remove('open');box.appendChild(x);R.classList.add('open')}
   const hits=search(q),list=el('div');box.appendChild(list);
-  if(withAsk&&ask&&!curated(q))runAsk(list,q,hits);else renderHits(list,q,hits);
+  renderHits(list,q,hits);if(withAsk&&ask&&!curated(q))runAsk(list,q,hits);
 }
 // 홈: 추천 질문 카드 (주제 탭)
 const QS={'가격':[['참고가 정하기','참고가는 판매가의 얼마로 해요?'],['가격 올리는 때','행사 전에 가격을 올려도 되는 때는?'],['옵션 추가금','옵션 추가금은 얼마까지 넣을 수 있어요?'],['쿠폰 문턱','샵쿠폰 9,000엔 조건은 어떤 가격 기준이에요?']],
