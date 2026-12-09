@@ -326,8 +326,8 @@ nav h4{font-size:12.5px;font-weight:700;letter-spacing:.06em}
 }
 
 /* 제목은 얇게, 맨 위 질문 칸은 각지게 */
-.h1{font-weight:300;letter-spacing:-.04em}
-.p1{font-weight:300}
+.h1{font-weight:500;letter-spacing:-.035em}
+.p1{font-weight:400}
 .page>h1{font-weight:400}
 .page>h2{font-weight:600}
 .page>h3{font-weight:600}
@@ -335,8 +335,13 @@ nav h4{font-size:12.5px;font-weight:700;letter-spacing:.06em}
 .sth h3{font-weight:500}
 .qc b{font-weight:600}
 .hi{font-weight:500}
+.hi[lang=ja]{font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;letter-spacing:.02em}
 .qbox{border-radius:0}
 .qbox .send{border-radius:0;box-shadow:none}
+
+/* 전부 각지게 (동그라미 아이콘·번호만 원형 유지) */
+*,*::before,*::after{border-radius:0 !important}
+.ava,.dot,.qc em,.fs i,.lfil button:before{border-radius:50% !important}
 </style>
 </head>
 <body>
@@ -347,7 +352,7 @@ nav h4{font-size:12.5px;font-weight:700;letter-spacing:.06em}
 <section class="hero">
 <div class="bubble">
 <img class="ava" src="assets/kid_avatar.png" alt="돋보기를 든 아이">
-<p class="hi">큐텐, 처음이죠?</p>
+<p class="hi" lang="ja">ようこそ、Qoo10へ</p>
 <h1 class="h1">무엇이든 물어보세요</h1>
 <p class="p1">노트를 다 읽고 대답해 줄게요</p>
 <form class="qbox" id="heroForm" autocomplete="off">
